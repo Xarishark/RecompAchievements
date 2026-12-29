@@ -69,7 +69,7 @@ void my_achievement_unlocked(const char* id, int from_save) {
 - Earning one again live later is fine: it moves up to Ranked.
 - RetroAchievements code can stay as it is. Our list is our own, in your words, not a copy of RetroAchievements' set.
 
-## Several games in one download
+## Several games in one project (a pack)
 
 List each game in `recomplauncher.json` under `games`, with an `id` of its own and the `args` that start that game directly. Each game then has its own achievement list.
 
