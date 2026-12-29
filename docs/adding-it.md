@@ -73,9 +73,9 @@ void my_achievement_unlocked(const char* id, int from_save) {
 
 List each game in `recomplauncher.json` under `games`, with an `id` of its own and the `args` that start that game directly. Each game then has its own achievement list.
 
-Link the library once. When your program starts, call `rl_ach_init` with the console of the game that was started, like `"snes"` or `"n64"` (`""` for source ports that use events).
+Link the library once. When your program starts, call `rl_ach_init` with the console of the game that was started, like `"snes"` or `"n64"` (`""` for source ports that use events). Call it once per start: a second call changes nothing.
 
-Achievements count when a player starts the game from its own tile in RecompLauncher. If they start your program and pick the game in your own menu, the launcher can't tell which game it is, and nothing counts.
+Achievements count when a player starts the game from its own tile in RecompLauncher. If they start your program and pick the game in your own menu, the launcher can't tell which game it is, and nothing counts. The same goes for a player who skipped Easy Setup, because your `args` aren't added then.
 
 Keep a game's `id` the same once it has a list. The list and the players' unlocks belong to that `id`.
 
