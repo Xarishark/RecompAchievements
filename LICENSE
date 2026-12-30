@@ -34,7 +34,8 @@ the Software as part of that Game. It gives no rights to our names (section 4).
 
 A Launcher may use the Software on the same terms as a Game (section 2), without asking us: to read
 and show the achievement and leaderboard lists that come with a Game, to receive the channel's
-messages, and to keep and show its own players' unlocks and results.
+messages, and to keep and show its own players' unlocks and results. A Launcher released under an
+open-source license may use it under that license, as section 2 says for Games.
 
 This doesn't cover our website, its API or what is kept there (players' profiles, unlocks, points
 and leaderboard results). Those need our written permission.
