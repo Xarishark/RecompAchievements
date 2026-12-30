@@ -128,11 +128,25 @@ These make an unlock count as Casual instead of Ranked. Call them where they app
 
 ## The list
 
-Memory and events lists are JSON files in the format in [SPEC.md](SPEC.md). RecompLauncher hosts them, so you can fix a rule without shipping an update. Send us your recomp and we'll write or check the list with you. Examples are in [examples/](../examples).
+There are two ways to give your game its list.
+
+**In `recomplauncher.json`.** Add `achievements` to the file. It's live with the release it ships in:
+
+```json
+"achievements": [
+  { "id": 1, "title": "Credits Roll", "description": "Beat the game", "points": 50, "type": "win", "event": "beat_final_boss" }
+]
+```
+
+The fields are in the [RecompLauncher SDK](https://recomplauncher.com/sdk). Nobody checks this list before it goes live, so check your file before you publish.
+
+**On the website**, for a project that doesn't have `recomplauncher.json`: the [List Builder](https://recomplauncher.com/achievements/make). Memory and events lists there are JSON files in the format in [SPEC.md](SPEC.md). RecompLauncher hosts them, so you can fix a rule without shipping an update. Send us your recomp and we'll write or check the list with you. Examples of this format are in [examples/](../examples).
+
+**Either way, an achievement's or leaderboard's number (`id`) never changes**, because players' unlocks and results are stored by it. If your game already has a list on the website and you move it into the file, start from **Copy as a section** there.
 
 ## Testing
 
-**Test Mode, no launcher needed.** Set `RL_ACH_TEST` to your list file and start your game the usual way:
+**Test Mode, no launcher needed.** Set `RL_ACH_TEST` to your list file (or your `recomplauncher.json`) and start your game the usual way:
 
 ```
 RL_ACH_TEST=my-list.json ./your-recomp                 # Linux, Mac
