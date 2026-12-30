@@ -109,7 +109,7 @@ rl_ach_presence("World 3-2, 47 stars");  // sent only when it changes
 | Time in Frames | frames, at 60 a second |
 | Time in Milliseconds | milliseconds |
 | Time in Seconds | seconds |
-| Time in Minutes | seconds (shown as minutes:seconds) |
+| Time in Minutes | minutes (shown as hours:minutes) |
 
 Values are whole numbers (32-bit). For a count that only grows, like "Most Wins", send the new total each time it goes up.
 
